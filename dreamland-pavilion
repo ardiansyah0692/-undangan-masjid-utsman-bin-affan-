@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Undangan Peresmian Masjid Utsman bin Affan – Dreamland Pavilion</title>
+  <meta name="description" content="Undangan peresmian Masjid Utsman bin Affan – Dreamland Pavilion, Minggu 17 Agustus 2025 pukul 11.30 WITA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --primary:#0ea5e9;
+      --accent:#10b981;
+      --dark:#0f172a;
+      --light:#f8fafc;
+      --glass: rgba(255,255,255,.15);
+      --glass-border: rgba(255,255,255,.25);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:#0b1220;color:#fff}
+    .hero{position:relative;min-height:100dvh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+    .bg-img{position:absolute;inset:0;background-image:url('https://images.unsplash.com/photo-1604594997660-df6a1a9e540f?q=80&w=2070&auto=format&fit=crop');background-size:cover;background-position:center;filter:brightness(.45);transform:scale(1.05)}
+    .hero-inner{position:relative;z-index:1;padding:24px;max-width:880px;width:100%}
+    .badge{display:inline-flex;gap:8px;align-items:center;background:var(--glass);backdrop-filter: blur(8px);border:1px solid var(--glass-border);border-radius:999px;padding:8px 14px;font-size:12px;letter-spacing:.3px}
+    .title{font-size:clamp(28px,6vw,48px);line-height:1.1;margin:16px 0 8px;font-weight:700}
+    .subtitle{opacity:.9;margin:0 0 18px;font-weight:400}
+    .card{background:var(--glass);backdrop-filter: blur(10px);border:1px solid var(--glass-border);border-radius:24px;padding:18px;margin:12px auto;max-width:860px}
+    .grid{display:grid;gap:12px}
+    @media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr)}}
+    .pill{border:1px dashed var(--glass-border);border-radius:16px;padding:12px}
+    .pill h4{margin:0 0 6px;font-size:14px;font-weight:600;opacity:.95}
+    .pill p{margin:0;font-size:14px;opacity:.9}
+    .section{padding:40px 16px}
+    .section h3{margin:0 0 14px;font-size:22px}
+    .agenda{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+    .agenda li{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.06);border:1px solid var(--glass-border);border-radius:16px;padding:12px}
+    .num{flex:0 0 32px;height:32px;border-radius:8px;background:linear-gradient(135deg,var(--primary),#38bdf8);display:flex;align-items:center;justify-content:center;font-weight:700}
+    .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .btn{appearance:none;border:0;cursor:pointer;text-decoration:none;border-radius:999px;padding:12px 16px;font-weight:600;display:inline-flex;align-items:center;gap:10px}
+    .btn.primary{background:linear-gradient(135deg,var(--primary),#38bdf8);color:#001018}
+    .btn.secondary{background:linear-gradient(135deg,var(--accent),#34d399);color:#00140f}
+    .btn.ghost{background:transparent;border:1px solid var(--glass-border);color:#fff}
+    .footer{opacity:.7;text-align:center;font-size:12px;padding:24px}
+    .countdown{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+    .timebox{min-width:64px;padding:10px 8px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid var(--glass-border)}
+    .timebox b{display:block;font-size:18px}
+    .audio-wrap{display:flex;gap:8px;justify-content:center;align-items:center;margin-top:10px}
+    .notice{font-size:12px;opacity:.8;margin-top:6px}
+  </style>
+</head>
+<body>
+  <section class="hero" id="home">
+    <div class="bg-img" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <span class="badge">🕌 Peresmian Masjid</span>
+      <h1 class="title">Masjid Utsman bin Affan</h1>
+      <p class="subtitle">Dreamland Pavilion – Makassar</p>
+
+      <div class="card">
+        <div class="grid">
+          <div class="pill">
+            <h4>Hari/Tanggal</h4>
+            <p><strong>Minggu, 17 Agustus 2025</strong></p>
+          </div>
+          <div class="pill">
+            <h4>Waktu</h4>
+            <p><strong>11.30 WITA – Selesai</strong></p>
+          </div>
+          <div class="pill">
+            <h4>Tempat</h4>
+            <p><strong>Kompleks Dreamland Pavilion, Makassar</strong></p>
+          </div>
+        </div>
+        <div class="countdown" id="countdown" aria-live="polite"></div>
+        <div class="cta">
+          <a class="btn primary" id="addToCalendar" download="Peresmian-Masjid-Utsman.ics" href="#">+ Tambah ke Kalender</a>
+          <a class="btn ghost" href="#agenda">Lihat Susunan Acara</a>
+          <a class="btn secondary" target="_blank" rel="noopener" href="https://maps.app.goo.gl/bVJLUwkWPCZtP8xdA">📍 Lihat Lokasi</a>
+        </div>
+        <div class="audio-wrap">
+          <button class="btn ghost" id="playMusic">▶︎ Putar Musik</button>
+          <audio id="bgm" preload="auto">
+            <source src="music/shalawat.mp3" type="audio/mpeg" />
+          </audio>
+        </div>
+        <p class="notice">Catatan: Beberapa browser memerlukan interaksi untuk memutar musik. Tekan tombol "Putar Musik" di atas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="agenda">
+    <div class="card" style="max-width:860px">
+      <h3>Susunan Acara</h3>
+      <ol class="agenda">
+        <li><span class="num">1</span> <div><strong>Pembukaan</strong></div></li>
+        <li><span class="num">2</span> <div><strong>Pembacaan Ayat Suci Al-Qur’an</strong></div></li>
+        <li><span class="num">3</span> <div><strong>Sambutan Ketua Panitia</strong></div></li>
+        <li><span class="num">4</span> <div><strong>Sambutan Ketua Yayasan</strong></div></li>
+        <li><span class="num">5</span> <div><strong>Peresmian Masjid</strong></div></li>
+        <li><span class="num">6</span> <div><strong>Shalat Dzuhur berjamaah</strong></div></li>
+      </ol>
+
+      <div class="cta" style="margin-top:16px">
+        <a class="btn primary" target="_blank" rel="noopener" href="https://wa.me/6285343599840?text=Assalamu'alaikum%2C%20insyaAllah%20saya%20HADIR%20pada%20Peresmian%20Masjid%20Utsman%20bin%20Affan%20(17%20Agustus%202025%20pukul%2011.30%20WITA).">✅ Konfirmasi Hadir</a>
+        <a class="btn ghost" target="_blank" rel="noopener" href="https://wa.me/6285343599840?text=Assalamu'alaikum%2C%20maaf%20saya%20belum%20bisa%20hadir%20pada%20Peresmian%20Masjid%20Utsman%20bin%20Affan.">❌ Tidak Hadir</a>
+        <a class="btn secondary" id="qrlink" target="_blank" rel="noopener" href="#">🖨️ Cetak & QR Undangan</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="card" style="max-width:860px">
+      <h3>Informasi Tambahan</h3>
+      <p>Dimohon hadir tepat waktu. Berpakaian sopan dan rapi. Parkir tersedia di area Dreamland Pavilion.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    © 2025 Panitia Peresmian Masjid Utsman bin Affan – Dreamland Pavilion
+  </footer>
+
+  <script>
+    (function(){
+      const target = new Date('2025-08-17T11:30:00+08:00').getTime();
+      const el = document.getElementById('countdown');
+      function draw(){
+        const now = Date.now();
+        let diff = Math.max(0, target - now);
+        const d = Math.floor(diff / (1000*60*60*24)); diff -= d*24*60*60*1000;
+        const h = Math.floor(diff / (1000*60*60)); diff -= h*60*60*1000;
+        const m = Math.floor(diff / (1000*60)); diff -= m*60*1000;
+        const s = Math.floor(diff / 1000);
+        el.innerHTML = `<div class="timebox"><b>${d}</b>Hari</div><div class="timebox"><b>${h}</b>Jam</div><div class="timebox"><b>${m}</b>Menit</div><div class="timebox"><b>${s}</b>Detik</div>`;
+      }
+      draw();
+      setInterval(draw, 1000);
+    })();
+
+    (function(){
+      const audio = document.getElementById('bgm');
+      const btn = document.getElementById('playMusic');
+      let playing = false;
+      btn.addEventListener('click', async ()=>{
+        try{
+          if(!playing){ await audio.play(); playing = true; btn.textContent = '⏸︎ Jeda Musik'; }
+          else{ audio.pause(); playing = false; btn.textContent = '▶︎ Putar Musik'; }
+        }catch(e){ alert('Gagal memutar audio. Pastikan file musik tersedia.'); }
+      });
+    })();
+
+    (function(){
+      const a = document.getElementById('addToCalendar');
+      const start = '20250817T033000Z';
+      const end   = '20250817T053000Z';
+      const ics = `BEGIN:VCALENDAR\nVERSION:2.0\nPRODID:-//Undangan Digital//ID\nCALSCALE:GREGORIAN\nMETHOD:PUBLISH\nBEGIN:VEVENT\nUID:${Date.now()}@undangan\nDTSTAMP:${start}\nDTSTART:${start}\nDTEND:${end}\nSUMMARY:Peresmian Masjid Utsman bin Affan\nLOCATION:Kompleks Dreamland Pavilion, Makassar\nDESCRIPTION:Peresmian Masjid Utsman bin Affan – Dreamland Pavilion.\nEND:VEVENT\nEND:VCALENDAR`;
+      const blob = new Blob([ics], {type:'text/calendar'});
+      a.href = URL.createObjectURL(blob);
+    })();
+
+    (function(){
+      const link = location.href;
+      const qr = `https://chart.googleapis.com/chart?cht=qr&chs=300x300&chl=${encodeURIComponent(link)}`;
+      const qrlink = document.getElementById('qrlink');
+      qrlink.href = qr;
+    })();
+  </script>
+</body>
+</html>
